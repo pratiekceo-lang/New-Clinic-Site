@@ -1,0 +1,6 @@
+{
+  "name": "Dental Health - Quality Healthcare",
+  "description": "A single-page dental clinic landing page featuring modern treatments, implant dentistry, and smile makeovers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
